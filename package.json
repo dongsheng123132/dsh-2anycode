@@ -1,0 +1,85 @@
+{
+  "name": "dsh-2anycode",
+  "version": "0.1.0",
+  "description": "2AnyCode (2Any) — Native multi-subscription CLI agent console for DeepSeek Harness (Antigravity / Codex / Claude / Kimi / Cursor / ACP) with multi-account pools, T3/Orca one-click import, cross-provider Delta Handoff, and optional Reverse MCP approval bridge.",
+  "license": "MIT",
+  "type": "module",
+  "main": "./adapters/dsh-plugin/host.mjs",
+  "bin": {
+    "2any": "./bin/2any.mjs"
+  },
+  "exports": {
+    ".": "./adapters/dsh-plugin/host.mjs",
+    "./client": "./adapters/dsh-plugin/client.js",
+    "./core": "./core/index.mjs",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "bin/",
+    "core/",
+    "adapters/dsh-plugin/",
+    "skills/",
+    "README.md",
+    "AGENTS.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "2anycode",
+    "2any",
+    "antigravity",
+    "agy",
+    "codex",
+    "claude-code",
+    "acp",
+    "multi-account",
+    "delta-handoff",
+    "t3code",
+    "native-subscription"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dongsheng123132/dsh-2anycode.git"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "test": "node --test test/core.test.mjs test/client-slots.test.mjs",
+    "test:live": "node test/e2e-live.mjs"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./adapters/dsh-plugin/cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-plugin-manager"
+      ]
+    },
+    "market": {
+      "name": {
+        "en": "2AnyCode (2Any)",
+        "zh": "2AnyCode · 原生多订阅控制台"
+      },
+      "description": {
+        "en": "Run multiple native Antigravity, Codex, Claude & ACP subscriptions in DSH with one-click T3/Orca import, settings UI, and cross-provider Delta Handoff.",
+        "zh": "在 DSH 里统一管理多个原生 Antigravity / Codex / Claude / ACP 订阅账号，支持 T3/Orca 一键导入、设置页热更新、跨家增量接力与可选反向 MCP 审批。"
+      },
+      "category": "providers",
+      "tags": [
+        "2anycode",
+        "antigravity",
+        "codex",
+        "claude",
+        "acp",
+        "multi-account",
+        "handoff",
+        "subscriptions"
+      ]
+    }
+  }
+}

@@ -1,0 +1,5 @@
+- insert:
+    - id: dsh-2anycode
+      name: dsh-2anycode
+      # 2AnyCode (2Any): Native multi-subscription CLI console (agy / codex / claude / ACP).
+      # Accounts and handoff cursors live in ~/.dsh/2anycode/ and hot-reload without restarting DSH.
