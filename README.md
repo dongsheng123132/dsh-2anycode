@@ -1,5 +1,7 @@
 # 2AnyCode (`dsh-2anycode`)
 
+![2AnyCode — 你的订阅，就是 DSH 的模型](docs/og-1200x630.png)
+
 > **一句话**：在 DSH 里直接用你已经付费的 **Codex / Claude / Antigravity / Kimi / Cursor / 任意 ACP** 订阅 —— 不用 API Key。
 
 **它不是什么**：不是 T3 Code 的替代品，也不是「在 DSH 里跑 T3 Code」。T3 Code / Orca 只出现两次：导入时**只读**扫一遍你已登录的配置（省一次重新登录），以及模型菜单的简洁风格参考。没有一行 T3 Code 的代码。
