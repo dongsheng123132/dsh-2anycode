@@ -1,8 +1,10 @@
 # 2AnyCode (`dsh-2anycode`)
 
-> **简称 2Any** —— DeepSeek Harness (DSH) 的原生多订阅 CLI 控制台（Antigravity / Codex / Claude / Kimi / Cursor / Gemini / Pi / OpenCode / OMP / 任意 ACP）。
+> **一句话**：在 DSH 里直接用你已经付费的 **Codex / Claude / Antigravity / Kimi / Cursor / 任意 ACP** 订阅 —— 不用 API Key。
 
-用你习惯的 **DeepSeek Harness** 界面，同时驾驭多个原生订阅账号（例如 **2 个 Antigravity + N 个 Codex + Claude + 任意 ACP**），**100% 走本机官方签名 CLI 二进制（零 OAuth 代理封号风险）**，并支持 **跨 Provider 增量接力（Delta Handoff）** 与 **T3 Code / Orca / 本机 CLI 一键导入**。
+**它不是什么**：不是 T3 Code 的替代品，也不是「在 DSH 里跑 T3 Code」。T3 Code / Orca 只出现两次：导入时**只读**扫一遍你已登录的配置（省一次重新登录），以及模型菜单的简洁风格参考。没有一行 T3 Code 的代码。
+
+**它是什么**：一段把**本机官方签名 CLI** 注册成 DSH 模型分组的插件。装上后底部模型菜单多出 `2Any · Codex`、`2Any · Claude`、`2Any · agy1`，选中发消息，这一轮就交给对应 CLI 进程去跑，结果流回同一个对话框。同一驱动可挂多个订阅账号（热切换不重建菜单），同一条会话可跨模型接力（Delta Handoff），全程 **100% 走官方 CLI：零 OAuth 代理、零 API Key、遇 429/403 立即熔断不自动轮号**。
 
 ---
 

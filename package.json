@@ -62,12 +62,12 @@
     },
     "market": {
       "name": {
-        "en": "2AnyCode (2Any)",
-        "zh": "2AnyCode · 原生多订阅控制台"
+        "en": "2AnyCode (2Any) · native multi-subscription console",
+        "zh": "2AnyCode（2Any）· 原生多订阅控制台"
       },
       "description": {
-        "en": "Run multiple native Antigravity, Codex, Claude & ACP subscriptions in DSH with one-click T3/Orca import, settings UI, and cross-provider Delta Handoff.",
-        "zh": "在 DSH 里统一管理多个原生 Antigravity / Codex / Claude / ACP 订阅账号，支持 T3/Orca 一键导入、设置页热更新、跨家增量接力与可选反向 MCP 审批。"
+        "en": "Turn the official CLIs you are already signed into into DSH models — Codex, Claude, Antigravity, Kimi, Cursor and any ACP agent. Multiple accounts per CLI with hot switching, one-click T3 Code / Orca login import, and mid-session model handoff. 100% official signed CLIs: no OAuth proxying, no API keys.",
+        "zh": "把本机已登录的官方 CLI 变成 DSH 的模型：Codex、Claude、Antigravity、Kimi、Cursor 与任意 ACP。多账号热切换、一键导入 T3 Code / Orca 登录态、同一会话跨模型接力；100% 走官方签名 CLI，零 OAuth 代理，不用 API Key。"
       },
       "category": "providers",
       "tags": [
