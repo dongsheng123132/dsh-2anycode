@@ -74,7 +74,7 @@ dsh-2anycode/
 ## 在 DSH 里安装
 
 ```bash
-# 方式一：从 npm（当前尚未发布，发布后可用）
+# 方式一：从 npm（推荐）
 dsh plugin --profile desktop add dsh-2anycode
 
 # 方式二：从 GitHub 直接挂本地 link
@@ -90,6 +90,7 @@ dsh plugin --profile desktop add link:/path/to/dsh-2anycode
 
 ## 发布状态
 
-- **GitHub 公开仓**：已发布（v0.1.0，单次初始提交）。
-- **npm**：暂未发布。
+- **npm**：已发布 **0.1.0** —— `dsh plugin --profile <name> add dsh-2anycode`
+- **GitHub 公开仓**：已发布（https://github.com/dongsheng123132/dsh-2anycode）
+- 干净 Profile 冷启动验收已通过：从 npm 安装后 `PKG_VERSION=0.1.0`、宿主注册 `2any-agy` 路由、模型列表返回 3 个收藏模型。
 - 完整协作约定与已知限制见 `AGENTS.md` 与 `HANDOFF.md`。
