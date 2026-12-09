@@ -66,3 +66,28 @@ dsh-2anycode/
     ├── core.test.mjs          # 单元测试
     └── e2e-live.mjs           # 真实双账号 + 跨家接力端到端测试
 ```
+
+---
+
+## 在 DSH 里安装
+
+```bash
+# 方式一：从 npm（当前尚未发布，发布后可用）
+dsh plugin --profile desktop add dsh-2anycode
+
+# 方式二：从 GitHub 直接挂本地 link
+git clone https://github.com/dongsheng123132/dsh-2anycode.git
+dsh plugin --profile desktop add link:/path/to/dsh-2anycode
+```
+
+装上后重启一次 DSH，在「设置 → 插件 → 2AnyCode (2Any)」里导入账号；模型菜单出现 `2Any · <CLI>` 分组即为生效。
+
+- 账号配置与接力游标都在 `~/.dsh/2anycode/`（`accounts.json`），插件包与仓库里没有任何凭据。
+- Claude 账号会自动读取该 profile 的 `settings.json`，magpie / DeepSeek / LiteLLM 等自定义网关的模型直接出现在菜单里；官方订阅配置不受影响。
+- 收藏模型在设置页手工勾选，改动即时保存并热刷新菜单。
+
+## 发布状态
+
+- **GitHub 公开仓**：已发布（v0.1.0，单次初始提交）。
+- **npm**：暂未发布。
+- 完整协作约定与已知限制见 `AGENTS.md` 与 `HANDOFF.md`。
